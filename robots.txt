@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blkrtiktok-cmyk.github.io/kio-auto-web-empire/sitemap.xml
